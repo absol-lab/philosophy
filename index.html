@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="app-version" content="6.52" />
+    <meta name="app-version" content="7.66" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Philabo" />
     <meta name="theme-color" content="#faf9f6" />
@@ -20,7 +20,7 @@
       // テスト・演習の最中は読み直さない: アプリ側が回答中は
       // window.philUpdDefer = true を立てる（未配線でも起動時の取り直しは働く）。
       (function () {
-        var V = "6.52";
+        var V = "7.66"; // build.mjs が APP_VER で置換する (手書き禁止: v6.52 のまま残り起動ごとに読み直しが走った)
         function updDefer() {
           if (window.philUpdDefer) return true;
           var a = document.activeElement;
